@@ -5,6 +5,12 @@
 		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject.wiki.git">개발계획</a>
 	</li>
 </ul>
+<h4> :busts_in_silhouette: </h4>
+<ul>
+	<li>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject.wiki.git">역할분담</a>
+	</li>
+</ul>
 
 
 
