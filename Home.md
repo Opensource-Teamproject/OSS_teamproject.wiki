@@ -2,13 +2,13 @@
 <h4> :calendar: Planning </h4>
 <ul>
 	<li>
-		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject.wiki/개발계획">개발계획</a>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/개발계획#개발계획">개발계획</a>
 	</li>
 </ul>
 <h4> :busts_in_silhouette: </h4>
 <ul>
 	<li>
-		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject.wiki/역할분담">역할분담</a>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/역할분담#역할분담">역할분담</a>
 	</li>
 </ul>
 
