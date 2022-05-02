@@ -2,7 +2,6 @@
 <h4> 1. Planning </h4>
 <ul>
 	<li>
-		::marker
 		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject.wiki.git">개발계획</a>
 	</li>
 </ul>
