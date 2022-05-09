@@ -11,6 +11,11 @@
 		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/역할분담#역할분담">역할분담</a>
 	</li>
 </ul>
-
+<h4> 🥇 :Readme.md: </h4>
+<ul>
+	<li>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/역할분담#역할분담">역할분담</a>
+	</li>
+</ul>
 
 
