@@ -17,10 +17,10 @@
 		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/Readme.md#Readme.md">Readme.md</a>
 	</li>
 </ul>
-<h4> 🥇 팀원 평가 </h4>
+<h4> 💯  팀원 평가 </h4>
 <ul>
 	<li>
-		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/Readme.md#Readme.md">팀원 평가</a>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/팀원 평가#팀원 평가">팀원 평가</a>
 	</li>
 </ul>
 
