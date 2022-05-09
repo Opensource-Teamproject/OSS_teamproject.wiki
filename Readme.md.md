@@ -1,16 +1,19 @@
 # 기능설명
 > Create 일정     
 팀 프로젝트에서 맡은 할 일을 생성해줍니다.   
-![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Create.png){: width="414"}   
+![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Create.png)   
 
 > Read 일정     
 적은 할 일들을 List로 보여줍니다.     
+![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Read.png)   
 
 > Update 일정     
 일정을 수정할 수 있습니다.     
+![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Update.png)   
 
 > Delete 일정     
 일정을 삭제할 수 있습니다.     
+![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Delete.png)   
 
 > 이름검색     
 할 일의 작성자를 검색할 수 있습니다.     
