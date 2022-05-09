@@ -17,5 +17,11 @@
 		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/Readme.md#Readme.md">Readme.md</a>
 	</li>
 </ul>
+<h4> 🥇 팀원 평가 </h4>
+<ul>
+	<li>
+		<a href = "https://github.com/Opensource-Teamproject/OSS_teamproject/wiki/Readme.md#Readme.md">팀원 평가</a>
+	</li>
+</ul>
 
 
