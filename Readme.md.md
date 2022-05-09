@@ -1,7 +1,7 @@
 # 기능설명
 > Create 일정     
 팀 프로젝트에서 맡은 할 일을 생성해줍니다.   
-![create]("https://github.com/Opensource-Teamproject/OSS_teamproject.git/Screenshots/Create.png")   
+![create](https://github.com/Opensource-Teamproject/OSS_teamproject/blob/main/Screenshots/Create.png)   
 
 > Read 일정     
 적은 할 일들을 List로 보여줍니다.     
